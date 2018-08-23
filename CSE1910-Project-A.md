@@ -1,0 +1,1 @@
+Students develop project design and management skills to extend and enhance competencies and skills in other CTS courses through contexts that are personally relevant.
